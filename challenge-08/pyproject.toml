@@ -1,0 +1,10 @@
+[project]
+name = "challenge-08"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "dapr[workflow]>=1.19",
+    "fastapi>=0.168.1",
+    "pydantic>=2.14.4",
+    "uvicorn>=0.30",
+]
